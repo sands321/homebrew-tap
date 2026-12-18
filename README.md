@@ -29,3 +29,23 @@ otool -L /Applications/Curtain.app/Contents/MacOS/Curtain | grep -i ScreenCaptur
 - Homepage & 28s Demo: https://clydetools.com/
 - Technical Guide (Skydive / CUA Privacy): https://clydetools.com/guides/hide-sensitive-windows-openai-skydive-macos
 - Support: chengcheu321@gmail.com | [@sands321_](https://x.com/sands321_)
+
+## HourSlate for macOS
+
+Native SwiftUI & CoreGraphics (`1.4 MB`, Apple Developer ID signed & notarized, macOS 14+ Apple Silicon) offline menu bar time tracker, 1-click Harvest CSV importer, and multi-page PDF invoice maker for solo freelancers.
+
+### Install via Homebrew
+
+```bash
+brew install --cask sands321/tap/hourslate
+```
+
+### Free Tier & License
+
+- Free tier includes unlimited menu bar & manual tracking, unlimited Harvest CSV imports, unlimited Harvest-compatible CSV backup exports, and `2` unwatermarked PDF invoices.
+- Unlimited PDF invoice exports unlock with a `$19 USD + applicable tax` one-time license key (up to 3 Macs, no subscription): [HourSlate Pricing](https://clydetools.com/hourslate/#pricing).
+
+### Links
+
+- Homepage & Direct `.dmg`: https://clydetools.com/hourslate/
+- Harvest CSV Migration Guide: https://clydetools.com/guides/migrate-harvest-csv-offline-macos-invoicing/
